@@ -4,7 +4,7 @@
 
 Full-color stages, enemies, bosses and inventory, optional NES music, and configurable quality-of-life options—all in a patched ROM that uses the Game Boy Color's own color hardware.
 
-**[Download the IPS patch](https://github.com/pikamus/KidIcarusDX/releases/download/v1.0/Kid-Icarus-DX-v1.0.ips)** · [Alternate download](https://raw.githubusercontent.com/pikamus/KidIcarusDX/main/patches/Kid-Icarus-DX-v1.0.ips) · **[Release notes](https://github.com/pikamus/KidIcarusDX/releases/tag/v1.0)** · **[Patching guide](PATCHING.md)**
+**[Download the IPS patch](https://github.com/pikamus/KidIcarusDX/releases/download/v1.01/Kid-Icarus-DX-v1.01.ips)** · [Alternate download](https://raw.githubusercontent.com/pikamus/KidIcarusDX/main/patches/Kid-Icarus-DX-v1.01.ips) · **[Release notes](https://github.com/pikamus/KidIcarusDX/releases/tag/v1.01)** · **[Patching guide](PATCHING.md)**
 
 <p align="center">
   <img src="images/title.png" alt="Kid Icarus DX title screen with colored logo, green stonework and an Options menu" width="480">
@@ -16,12 +16,11 @@ This fan project brings color to Pit's Game Boy adventure, with palettes for the
 
 The patch also updates scrolling transfers and sprite-palette handling for Game Boy Color, and adds an Options menu to the title screen.
 
-**Current release: v1.0 — October 23, 2026.** The colorization is complete. Full playthrough and physical-hardware validation remain outstanding.
+**Current release: v1.01 — October 27, 2026.** The colorization is complete. Full playthrough and physical-hardware validation remain outstanding.
 
-## New in 1.0
+## New in 1.01
 
-- Restored Pit’s laurel crown.
-- Finished coloring all three fortresses.
+- Fixed enemy spawning in stage 1-3.
 
 ## Screenshots
 
